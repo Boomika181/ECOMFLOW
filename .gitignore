@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Database & local storage
+*.db
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+
+# Generated reports (keep directory, ignore runtime outputs)
+generated_reports/*.xlsx
+!generated_reports/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

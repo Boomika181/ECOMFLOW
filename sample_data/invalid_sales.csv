@@ -1,0 +1,10 @@
+order_id,order_date,product_id,quantity,unit_price,sales_channel
+ORD-90001,2026-11-10,WF-101,2,189.99,Direct Web
+ORD-90001,2026-11-10,WF-101,2,189.99,Direct Web
+ORD-90002,not-a-date,WF-102,1,114.99,Amazon Marketplace
+ORD-90003,2026-11-11,FC-201,-4,34.99,Direct Web
+ORD-90004,2026-11-12,UNKNOWN-999,2,49.99,Wholesale B2B
+ORD-90005,2026-11-13,RC-301,3,abc,Retail Partners
+,2026-11-14,HA-401,1,22.99,Direct Web
+ORD-90006,2026-11-15,HA-402,0,28.99,
+ORD-90007,2026-11-16,WF-104,3,36.99,Direct Web
